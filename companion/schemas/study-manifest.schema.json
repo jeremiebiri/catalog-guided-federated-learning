@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:digital-catalog:schema:1.0:study-manifest",
+  "title": "study-manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "study_id",
+    "task_digest",
+    "initial_model_digest",
+    "authorized_sites",
+    "decision_digests",
+    "cohort_rule_digest",
+    "preprocessing_digest",
+    "weighting_mode",
+    "privacy_profile",
+    "minimum_survivors",
+    "collusion_budget",
+    "max_rounds",
+    "release_profile_digest",
+    "valid_from",
+    "valid_until"
+  ],
+  "properties": {
+    "study_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:-]{1,128}$"
+    },
+    "task_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "initial_model_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "authorized_sites": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9._:-]{1,128}$"
+      }
+    },
+    "decision_digests": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "cohort_rule_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "preprocessing_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "weighting_mode": {
+      "type": "string",
+      "enum": [
+        "encounter-weighted",
+        "equal-site",
+        "custom-mpc"
+      ]
+    },
+    "privacy_profile": {
+      "type": "string",
+      "enum": [
+        "restricted-aggregate",
+        "protected-additive",
+        "protected-division",
+        "sequential-hop"
+      ]
+    },
+    "minimum_survivors": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "collusion_budget": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "max_rounds": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "release_profile_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "valid_from": {
+      "type": "string"
+    },
+    "valid_until": {
+      "type": "string"
+    }
+  }
+}

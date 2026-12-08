@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:digital-catalog:schema:1.0:round-commit",
+  "title": "round-commit",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "study_digest",
+    "descriptor_digest",
+    "round_number",
+    "attempt_number",
+    "accepted_sites",
+    "contribution_digests",
+    "output_model_digest",
+    "expected_previous_commit_digest",
+    "state",
+    "acknowledging_sites",
+    "weighting_reference",
+    "status_event_digest"
+  ],
+  "properties": {
+    "study_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "descriptor_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "round_number": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "attempt_number": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "accepted_sites": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9._:-]{1,128}$"
+      }
+    },
+    "contribution_digests": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "output_model_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "expected_previous_commit_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "state": {
+      "type": "string",
+      "enum": [
+        "proposed",
+        "committed",
+        "aborted"
+      ]
+    },
+    "acknowledging_sites": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9._:-]{1,128}$"
+      }
+    },
+    "weighting_reference": {
+      "type": "string"
+    },
+    "status_event_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "abort_reason": {
+      "type": "string"
+    }
+  }
+}

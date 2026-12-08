@@ -1,0 +1,815 @@
+{
+  "description": "Reference fixture inputs and expected labels; not executed tests",
+  "fixtures": [
+    {
+      "case_id": "eligibility-01",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "pass",
+        "governance": "pass",
+        "operational": "pass"
+      },
+      "expected_admit": true
+    },
+    {
+      "case_id": "eligibility-02",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "pass",
+        "governance": "pass",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-03",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "pass",
+        "governance": "pass",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-04",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "pass",
+        "governance": "fail",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-05",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "pass",
+        "governance": "fail",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-06",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "pass",
+        "governance": "fail",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-07",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "pass",
+        "governance": "review",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-08",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "pass",
+        "governance": "review",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-09",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "pass",
+        "governance": "review",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-10",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "fail",
+        "governance": "pass",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-11",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "fail",
+        "governance": "pass",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-12",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "fail",
+        "governance": "pass",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-13",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "fail",
+        "governance": "fail",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-14",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "fail",
+        "governance": "fail",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-15",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "fail",
+        "governance": "fail",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-16",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "fail",
+        "governance": "review",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-17",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "fail",
+        "governance": "review",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-18",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "fail",
+        "governance": "review",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-19",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "review",
+        "governance": "pass",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-20",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "review",
+        "governance": "pass",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-21",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "review",
+        "governance": "pass",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-22",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "review",
+        "governance": "fail",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-23",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "review",
+        "governance": "fail",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-24",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "review",
+        "governance": "fail",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-25",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "review",
+        "governance": "review",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-26",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "review",
+        "governance": "review",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-27",
+      "dimensions": {
+        "scientific": "pass",
+        "technical": "review",
+        "governance": "review",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-28",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "pass",
+        "governance": "pass",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-29",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "pass",
+        "governance": "pass",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-30",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "pass",
+        "governance": "pass",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-31",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "pass",
+        "governance": "fail",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-32",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "pass",
+        "governance": "fail",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-33",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "pass",
+        "governance": "fail",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-34",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "pass",
+        "governance": "review",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-35",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "pass",
+        "governance": "review",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-36",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "pass",
+        "governance": "review",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-37",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "fail",
+        "governance": "pass",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-38",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "fail",
+        "governance": "pass",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-39",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "fail",
+        "governance": "pass",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-40",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "fail",
+        "governance": "fail",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-41",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "fail",
+        "governance": "fail",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-42",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "fail",
+        "governance": "fail",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-43",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "fail",
+        "governance": "review",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-44",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "fail",
+        "governance": "review",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-45",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "fail",
+        "governance": "review",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-46",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "review",
+        "governance": "pass",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-47",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "review",
+        "governance": "pass",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-48",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "review",
+        "governance": "pass",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-49",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "review",
+        "governance": "fail",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-50",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "review",
+        "governance": "fail",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-51",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "review",
+        "governance": "fail",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-52",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "review",
+        "governance": "review",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-53",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "review",
+        "governance": "review",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-54",
+      "dimensions": {
+        "scientific": "fail",
+        "technical": "review",
+        "governance": "review",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-55",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "pass",
+        "governance": "pass",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-56",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "pass",
+        "governance": "pass",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-57",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "pass",
+        "governance": "pass",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-58",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "pass",
+        "governance": "fail",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-59",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "pass",
+        "governance": "fail",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-60",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "pass",
+        "governance": "fail",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-61",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "pass",
+        "governance": "review",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-62",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "pass",
+        "governance": "review",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-63",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "pass",
+        "governance": "review",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-64",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "fail",
+        "governance": "pass",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-65",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "fail",
+        "governance": "pass",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-66",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "fail",
+        "governance": "pass",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-67",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "fail",
+        "governance": "fail",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-68",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "fail",
+        "governance": "fail",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-69",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "fail",
+        "governance": "fail",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-70",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "fail",
+        "governance": "review",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-71",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "fail",
+        "governance": "review",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-72",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "fail",
+        "governance": "review",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-73",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "review",
+        "governance": "pass",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-74",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "review",
+        "governance": "pass",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-75",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "review",
+        "governance": "pass",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-76",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "review",
+        "governance": "fail",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-77",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "review",
+        "governance": "fail",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-78",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "review",
+        "governance": "fail",
+        "operational": "review"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-79",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "review",
+        "governance": "review",
+        "operational": "pass"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-80",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "review",
+        "governance": "review",
+        "operational": "fail"
+      },
+      "expected_admit": false
+    },
+    {
+      "case_id": "eligibility-81",
+      "dimensions": {
+        "scientific": "review",
+        "technical": "review",
+        "governance": "review",
+        "operational": "review"
+      },
+      "expected_admit": false
+    }
+  ]
+}

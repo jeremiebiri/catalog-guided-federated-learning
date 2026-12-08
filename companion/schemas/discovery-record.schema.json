@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:digital-catalog:schema:1.0:discovery-record",
+  "title": "discovery-record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "site_id",
+    "dataset_id",
+    "catalog_version",
+    "schema_ref",
+    "purpose_class",
+    "expiry",
+    "availability",
+    "policy_handle"
+  ],
+  "properties": {
+    "site_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:-]{1,128}$"
+    },
+    "dataset_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:-]{1,128}$"
+    },
+    "catalog_version": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:-]{1,128}$"
+    },
+    "schema_ref": {
+      "type": "string"
+    },
+    "purpose_class": {
+      "type": "string"
+    },
+    "expiry": {
+      "type": "string"
+    },
+    "availability": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "low",
+            "high"
+          ],
+          "properties": {
+            "kind": {
+              "const": "band"
+            },
+            "low": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "high": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind",
+            "eligible"
+          ],
+          "properties": {
+            "kind": {
+              "const": "eligible"
+            },
+            "eligible": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "kind"
+          ],
+          "properties": {
+            "kind": {
+              "const": "withheld"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "policy_handle": {
+      "type": "string"
+    }
+  }
+}

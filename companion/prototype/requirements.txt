@@ -1,0 +1,7 @@
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+cryptography==50.0.0
+rfc8785==0.1.4
+jsonschema==4.26.0
+matplotlib==3.10.8

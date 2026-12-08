@@ -1,0 +1,19 @@
+{
+  "status": "planned-not-executed",
+  "negative_cases": [
+    "missing-dimension",
+    "wrong-snapshot",
+    "stale-policy-rule",
+    "invalid-signature",
+    "expired-decision",
+    "revoked-decision",
+    "wrong-model-parent",
+    "unapproved-roster",
+    "replayed-attempt",
+    "lost-status-service",
+    "insufficient-survivors",
+    "unacknowledged-commit",
+    "two-site-peer-confidentiality",
+    "aggregate-count-differencing"
+  ]
+}

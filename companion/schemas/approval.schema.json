@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:digital-catalog:schema:1.0:approval",
+  "title": "approval",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "subject_digest",
+    "issuer",
+    "role",
+    "signing_key_id",
+    "policy_version",
+    "issued_at",
+    "expires_at",
+    "signature_compact"
+  ],
+  "properties": {
+    "subject_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "issuer": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:-]{1,128}$"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "study-authority",
+        "institution",
+        "reviewer"
+      ]
+    },
+    "signing_key_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:-]{1,128}$"
+    },
+    "policy_version": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9._:-]{1,128}$"
+    },
+    "issued_at": {
+      "type": "string"
+    },
+    "expires_at": {
+      "type": "string"
+    },
+    "signature_compact": {
+      "type": "string"
+    }
+  }
+}

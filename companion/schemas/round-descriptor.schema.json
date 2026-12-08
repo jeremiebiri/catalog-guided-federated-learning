@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:digital-catalog:schema:1.0:round-descriptor",
+  "title": "round-descriptor",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "study_digest",
+    "round_number",
+    "attempt_number",
+    "nonce",
+    "roster",
+    "input_model_digest",
+    "expected_previous_commit_digest",
+    "deadline"
+  ],
+  "properties": {
+    "study_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "round_number": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "attempt_number": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "nonce": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32,}$"
+    },
+    "roster": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9._:-]{1,128}$"
+      }
+    },
+    "input_model_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "expected_previous_commit_digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "deadline": {
+      "type": "string"
+    },
+    "hop_index": {
+      "type": "integer",
+      "minimum": 0
+    }
+  }
+}

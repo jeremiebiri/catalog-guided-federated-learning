@@ -1,0 +1,29 @@
+{
+  "decision_id": "decision-A-1",
+  "site_id": "hospital-A",
+  "task_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "catalog_version": "A-2026-11",
+  "snapshot": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "rules_digest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "issuer": "hospital-A-policy",
+  "issued_at": "2026-11-05T09:00:00Z",
+  "expires_at": "2026-11-06T09:00:00Z",
+  "dimensions": {
+    "scientific": {
+      "status": "pass",
+      "evidence_ref": "local:scientific-verified"
+    },
+    "technical": {
+      "status": "pass",
+      "evidence_ref": "local:technical-verified"
+    },
+    "governance": {
+      "status": "pass",
+      "evidence_ref": "local:governance-verified"
+    },
+    "operational": {
+      "status": "pass",
+      "evidence_ref": "local:operational-verified"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "study_id": "cardio-illustration",
+  "task_digest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "initial_model_digest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+  "authorized_sites": [
+    "hospital-A",
+    "hospital-D"
+  ],
+  "decision_digests": [
+    "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+  ],
+  "cohort_rule_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+  "preprocessing_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+  "weighting_mode": "encounter-weighted",
+  "privacy_profile": "protected-additive",
+  "minimum_survivors": 3,
+  "collusion_budget": 0,
+  "max_rounds": 100,
+  "release_profile_digest": "2222222222222222222222222222222222222222222222222222222222222222",
+  "valid_from": "2026-11-05T09:00:00Z",
+  "valid_until": "2026-11-06T09:00:00Z"
+}
